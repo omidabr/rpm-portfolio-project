@@ -1,0 +1,13 @@
+# upload only the submission files
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/code/
+!/data/
+!/outputs/
+!/drafts/
+/drafts/*
+!/drafts/final_v6/
+~$*
+__pycache__/

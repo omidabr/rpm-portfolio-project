@@ -1,0 +1,14 @@
+metric,value,note
+calendar_years_ew_beats_acwi,4.0,"of 11 years: [2018, 2021, 2022, 2023]"
+ief_excess_over_tbills_full,-0.021219983540713666,annualised mean of IEF - rf_m
+ief_excess_over_tbills_h1,0.013227204764037909,annualised mean of IEF - rf_m
+ief_excess_over_tbills_h2,-0.05566717184546524,annualised mean of IEF - rf_m
+isp_eur_sd_ann,0.29698296236690763,ISP.MI return in EUR
+isp_eur_beta_acwi,1.111083256177097,excess return in EUR (USD rf) on ACWI excess return
+ew_tbill_5050_mean,0.07841804212742304,"half in EW, half at rf_ann"
+ew_tbill_5050_sd,0.06594122666752586,"T-bills have no risk, so SD = 0.5 x SD_EW"
+ew_tbill_5050_sharpe,0.8203346858179699,same Sharpe as EW (same line)
+month_ends_calendars_differ,9.0,"of 121: 2018-03: US 29, Milan 29, FX 30; 2018-12: US 31, Milan 28, FX 31; 2019-12: US 31, Milan 30, FX 31; 2020-12: US 31, Milan 30, FX 31; 2021-05: US 28, Milan 31, FX 31; 2021-12: US 31, Milan 30, FX 31; 2024-03: US 28, Milan 28, FX 29; 2024-12: US 31, Milan 30, FX 31; 2025-12: US 31, Milan 30, FX 31"
+corr_ief_acwi_oct2016_dec2021,-0.33994704111844976,2016-10 to 2021-12
+corr_ief_acwi_cal2022,0.6946529158310583,2022-01 to 2022-12
+corr_ief_acwi_jan2023_sep2026,0.5835388709169469,2023-01 to 2026-09

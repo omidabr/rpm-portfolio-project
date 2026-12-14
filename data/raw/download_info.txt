@@ -1,0 +1,9 @@
+cl_dividends.csv,2026-10-30 00:24
+eurusd_daily.csv,2026-10-30 00:24
+fred_GS10.csv,2026-10-30 00:24
+fred_TB3MS.csv,2026-10-30 00:24
+ief_dividends.csv,2026-10-30 00:24
+isp_mi_daily.csv,2026-10-30 00:24
+isp_mi_dividends.csv,2026-10-30 00:24
+yahoo_adjclose_daily.csv,2026-10-30 00:24
+yahoo_close_daily.csv,2026-10-30 00:24
